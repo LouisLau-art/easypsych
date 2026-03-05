@@ -1,0 +1,26 @@
+{
+    "language": "zh",
+    "welcome_shown": true,
+    "api_settings": {
+        "api_key": "40ea6fdc-9dba-4d67-bb60-3637556b0449",
+        "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+        "model_name": "doubao-seed-1-8-251228"
+    },
+    "questionnaire_settings": {
+        "random_order": false,
+        "max_consecutive_same_dim": 3,
+        "token_limit": 4000,
+        "max_tokens_per_response": 512,
+        "min_age": 16,
+        "max_age": 36
+    },
+    "file_selection": {
+        "questionnaire_file": "data/questionnaires/processed_core_questionnaire.xlsx",
+        "background_file": "data/subjects/volc_subjects.xlsx"
+    },
+    "output_settings": {
+        "output_format": "excel",
+        "output_filename": "EasyPsych_Results",
+        "output_directory": "data/results"
+    }
+}
